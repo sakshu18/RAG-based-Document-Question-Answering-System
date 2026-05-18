@@ -73,7 +73,7 @@ RAG_Document_Question_Answering/
 ## 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/Sakshu18/RAG_Document_Question_Answering.git
+git clone https://github.com/Sakshu18/RAG-based-Document-Question-Answering-System.git
 
 cd RAG_Document_Question_Answering
 ```
