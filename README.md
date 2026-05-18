@@ -195,6 +195,8 @@ The application allows users to:
 - Retrieve relevant document chunks
 - Generate accurate AI-powered responses
 
+<img width="1909" height="996" alt="RAG Demo" src="https://github.com/user-attachments/assets/8c508f3c-33fb-4b5f-a3d4-632c628c3922" />
+
 ---
 
 # 🚧 Future Improvements
