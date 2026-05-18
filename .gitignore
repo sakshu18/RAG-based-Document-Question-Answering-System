@@ -1,0 +1,6 @@
+venv/
+venvv/
+__pycache__/
+.env
+uploaded_document.pdf
+*.pyc
